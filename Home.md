@@ -9,7 +9,6 @@ If you need to rebuild the database follow these steps:
 1. First open **SQL Server Object Explorer** and locate the entry for your database.
 2. Right-click and select **Delete**
 3. When the **Delete Database** dialog appears check off **Delete backup and restore history information for databases** and **Close existing connections** then select **OK**
-4. Then in the .NET Core CLI run these commands: 
-`dotnet ef database update`
-`dotnet watch run`
+4. Then in the .NET Core CLI run this command to build the database: `dotnet ef database update`
+5. Then run this command to run the application and populate the database: `dotnet watch run`
 
